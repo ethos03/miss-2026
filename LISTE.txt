@@ -1,0 +1,33 @@
+Nom de fichier a donner a chaque photo (.jpg, .jpeg, .png ou .webp)
+
+ALS.jpg  =  Alsace : Chiara Blazevic
+AQU.jpg  =  Aquitaine : Solène Videau
+AUV.jpg  =  Auvergne : Lina Berthelier
+BOU.jpg  =  Bourgogne : Ilona Perrot
+BRE.jpg  =  Bretagne : Margot Ferré-Bernard
+CVL.jpg  =  Centre-Val de Loire : Justine Bourrelier
+CHA.jpg  =  Champagne-Ardenne : Céline Leduc
+COR.jpg  =  Corse : Satine Nomary
+CAZ.jpg  =  Côte d’Azur : May Haoues
+FRC.jpg  =  Franche-Comté : Emma Ninot
+GLP.jpg  =  Guadeloupe : Julia Désirée
+GUY.jpg  =  Guyane : Sandra Justine
+IDF.jpg  =  Île-de-France : Camilla Alash
+LAN.jpg  =  Languedoc : Candice Gauch
+LIM.jpg  =  Limousin : Élise Escuriol
+LOR.jpg  =  Lorraine : Léane Froment
+MTQ.jpg  =  Martinique : Maureen-Alycia Lucéa-Merlin
+MAY.jpg  =  Mayotte : Emma Saïd Issouf
+MPY.jpg  =  Midi-Pyrénées : Carla Rachail
+NPC.jpg  =  Nord-Pas-de-Calais : Shana Mendes
+NOR.jpg  =  Normandie : Pauline Gourlez
+NC.jpg  =  Nouvelle-Calédonie : Lana Prost
+PDL.jpg  =  Pays de la Loire : Maëlle Hamon
+PIC.jpg  =  Picardie : Marie Villez
+PCH.jpg  =  Poitou-Charentes : Mandy Goudal
+PRO.jpg  =  Provence : Ophélie Vitalbo
+REU.jpg  =  La Réunion : Laetitia Roguet
+RHA.jpg  =  Rhône-Alpes : Julia Grid-Costantino
+ROU.jpg  =  Roussillon : Juliette Gauthier
+SMSB.jpg  =  Saint-Martin et Saint-Barth : Naïla Parotte
+TAH.jpg  =  Tahiti : Leia Diard
